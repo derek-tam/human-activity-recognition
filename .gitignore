@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+env/
+venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Git
+.git/
+
+# IDE settings
+.idea/
+*.iml
+
+# Optional: macOS
+.DS_Store
+
+# Optional: logs
+*.log
